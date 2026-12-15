@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T21:05:49.766902",
+  "generated_utc": "2026-12-15T01:00:55.519964",
   "enso": {
     "season": "DJF 2026",
     "oni_value": -0.39,
@@ -10,7 +10,7 @@
       "commodity": "Cashew",
       "risk_level": "high",
       "risk_label": "HIGH RISK",
-      "detail": "Monitoring: Brong-Ahafo, Ghana, Benue, Nigeria. Issues: severe drought, excess rainfall (2 alerts).",
+      "detail": "Monitoring: Brong-Ahafo, Ghana, Benue, Nigeria. Issues: excess rainfall, severe drought (2 alerts).",
       "alert_count": 2,
       "price_impact": {
         "current_price": 1800,
@@ -61,8 +61,8 @@
       "commodity": "Cocoa",
       "risk_level": "high",
       "risk_label": "HIGH RISK",
-      "detail": "Monitoring: Ashanti, Ghana, Western, Ghana, Cross River, Nigeria, Ondo, Nigeria. Issues: consecutive drought, excess rainfall (7 alerts).",
-      "alert_count": 7,
+      "detail": "Monitoring: Ashanti, Ghana, Western, Ghana, Cross River, Nigeria, Ondo, Nigeria. Issues: excess rainfall, consecutive drought (6 alerts).",
+      "alert_count": 6,
       "price_impact": {
         "current_price": 8500,
         "unit": "MT",
@@ -73,12 +73,12 @@
         "price_increase_high_pct": 40,
         "timeline": "2-4 months",
         "risk_description": "High shortage risk",
-        "confidence": "High",
+        "confidence": "Medium",
         "enso_note": "",
         "historical_precedent": "In 2023-24, West African drought drove cocoa from $2,500 to $10,000+/MT (300% increase). Similar patterns are a serious warning sign.",
-        "alert_count": 7,
+        "alert_count": 6,
         "severe_count": 5,
-        "points_with_alerts": 3,
+        "points_with_alerts": 2,
         "total_points": 4
       },
       "recommendation": {
@@ -112,7 +112,7 @@
       "commodity": "Shea",
       "risk_level": "high",
       "risk_label": "HIGH RISK",
-      "detail": "Monitoring: Northern, Ghana, Upper West, Ghana, Niger State, Nigeria. Issues: consecutive drought, severe drought (2 alerts).",
+      "detail": "Monitoring: Northern, Ghana, Upper West, Ghana, Niger State, Nigeria. Issues: severe drought, consecutive drought (2 alerts).",
       "alert_count": 2,
       "price_impact": {
         "current_price": 1200,
@@ -425,12 +425,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 3.809629629629629,
+          "precip_current": 3.8624,
           "precip_avg": 5.68,
-          "precip_deviation": -32.9,
-          "temp_current": 25.27814814814815,
+          "precip_deviation": -32.0,
+          "temp_current": 25.267200000000003,
           "temp_avg": 24.91,
-          "humidity": 89.04037037037038
+          "humidity": 89.12360000000001
         },
         "202610": {
           "month": "202610",
@@ -452,12 +452,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 1.1733333333333333,
+          "precip_current": 1.16375,
           "precip_avg": 0.69,
-          "precip_deviation": 70.0,
-          "temp_current": 26.39833333333333,
+          "precip_deviation": 68.7,
+          "temp_current": 26.38125,
           "temp_avg": 25.58,
-          "humidity": 83.74333333333334
+          "humidity": 82.88500000000002
         }
       },
       "alerts": [
@@ -481,9 +481,9 @@
           "type": "excess_rainfall",
           "severity": "warning",
           "month": "202612",
-          "deviation_pct": 70.0,
+          "deviation_pct": 68.7,
           "title": "Excess rainfall: Ashanti, Ghana",
-          "detail": "202612: 70% above average (1.2 vs 0.7 mm/day). Flood/disease risk for Cocoa."
+          "detail": "202612: 69% above average (1.2 vs 0.7 mm/day). Flood/disease risk for Cocoa."
         }
       ],
       "status": "alert"
@@ -497,12 +497,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 2.5999999999999996,
+          "precip_current": 2.5931999999999995,
           "precip_avg": 4.44,
-          "precip_deviation": -41.4,
-          "temp_current": 25.280370370370377,
+          "precip_deviation": -41.6,
+          "temp_current": 25.2628,
           "temp_avg": 24.93,
-          "humidity": 87.64703703703705
+          "humidity": 87.53519999999999
         },
         "202610": {
           "month": "202610",
@@ -524,12 +524,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 3.0233333333333334,
+          "precip_current": 2.90375,
           "precip_avg": 1.32,
-          "precip_deviation": 129.0,
-          "temp_current": 27.28,
+          "precip_deviation": 120.0,
+          "temp_current": 27.28875,
           "temp_avg": 26.49,
-          "humidity": 82.65666666666665
+          "humidity": 82.12124999999999
         }
       },
       "alerts": [
@@ -553,9 +553,9 @@
           "type": "excess_rainfall",
           "severity": "alert",
           "month": "202612",
-          "deviation_pct": 129.0,
+          "deviation_pct": 120.0,
           "title": "Excess rainfall: Western, Ghana",
-          "detail": "202612: 129% above average (3.0 vs 1.3 mm/day). Flood/disease risk for Cocoa."
+          "detail": "202612: 120% above average (2.9 vs 1.3 mm/day). Flood/disease risk for Cocoa."
         }
       ],
       "status": "alert"
@@ -569,12 +569,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 11.98296296296296,
+          "precip_current": 12.652799999999997,
           "precip_avg": 9.49,
-          "precip_deviation": 26.3,
-          "temp_current": 26.065925925925928,
+          "precip_deviation": 33.3,
+          "temp_current": 26.046800000000005,
           "temp_avg": 24.89,
-          "humidity": 89.74444444444444
+          "humidity": 89.79199999999999
         },
         "202610": {
           "month": "202610",
@@ -596,12 +596,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 0.30000000000000004,
+          "precip_current": 0.22625000000000003,
           "precip_avg": 0.23,
           "precip_deviation": 0,
-          "temp_current": 26.09166666666667,
+          "temp_current": 25.716250000000002,
           "temp_avg": 24.96,
-          "humidity": 81.795
+          "humidity": 79.76125
         }
       },
       "alerts": [],
@@ -616,12 +616,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 9.849259259259258,
+          "precip_current": 10.4104,
           "precip_avg": 10.35,
-          "precip_deviation": -4.8,
-          "temp_current": 25.20148148148148,
+          "precip_deviation": 0.6,
+          "temp_current": 25.151999999999997,
           "temp_avg": 24.4,
-          "humidity": 92.24592592592593
+          "humidity": 92.4724
         },
         "202610": {
           "month": "202610",
@@ -643,25 +643,16 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 1.2133333333333334,
+          "precip_current": 0.9187500000000001,
           "precip_avg": 0.63,
-          "precip_deviation": 92.6,
-          "temp_current": 26.453333333333333,
+          "precip_deviation": 45.8,
+          "temp_current": 26.54,
           "temp_avg": 24.5,
-          "humidity": 87.56333333333332
+          "humidity": 83.84624999999998
         }
       },
-      "alerts": [
-        {
-          "type": "excess_rainfall",
-          "severity": "warning",
-          "month": "202612",
-          "deviation_pct": 92.6,
-          "title": "Excess rainfall: Ondo, Nigeria",
-          "detail": "202612: 93% above average (1.2 vs 0.6 mm/day). Flood/disease risk for Cocoa."
-        }
-      ],
-      "status": "warning"
+      "alerts": [],
+      "status": "ok"
     },
     {
       "name": "Northern, Ghana",
@@ -672,12 +663,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 5.812592592592593,
+          "precip_current": 6.060000000000001,
           "precip_avg": 6.15,
-          "precip_deviation": -5.5,
-          "temp_current": 27.06,
+          "precip_deviation": -1.5,
+          "temp_current": 27.052,
           "temp_avg": 26.27,
-          "humidity": 84.96851851851851
+          "humidity": 85.3196
         },
         "202610": {
           "month": "202610",
@@ -702,9 +693,9 @@
           "precip_current": 0.0,
           "precip_avg": 0.05,
           "precip_deviation": 0,
-          "temp_current": 28.666666666666668,
+          "temp_current": 28.195,
           "temp_avg": 25.75,
-          "humidity": 40.35333333333333
+          "humidity": 40.61625
         }
       },
       "alerts": [
@@ -736,12 +727,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 8.441481481481482,
+          "precip_current": 8.882,
           "precip_avg": 6.41,
-          "precip_deviation": 31.7,
-          "temp_current": 26.410000000000007,
+          "precip_deviation": 38.6,
+          "temp_current": 26.390800000000002,
           "temp_avg": 25.64,
-          "humidity": 85.1362962962963
+          "humidity": 85.51719999999999
         },
         "202610": {
           "month": "202610",
@@ -766,9 +757,9 @@
           "precip_current": 0.0,
           "precip_avg": 0.01,
           "precip_deviation": 0,
-          "temp_current": 28.368333333333336,
+          "temp_current": 28.152500000000003,
           "temp_avg": 24.55,
-          "humidity": 30.540000000000003
+          "humidity": 30.37875
         }
       },
       "alerts": [],
@@ -783,12 +774,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 9.295185185185185,
+          "precip_current": 9.554,
           "precip_avg": 7.76,
-          "precip_deviation": 19.8,
-          "temp_current": 27.02444444444445,
+          "precip_deviation": 23.1,
+          "temp_current": 27.023600000000002,
           "temp_avg": 25.9,
-          "humidity": 84.43777777777778
+          "humidity": 84.62400000000001
         },
         "202610": {
           "month": "202610",
@@ -813,9 +804,9 @@
           "precip_current": 0.0,
           "precip_avg": 0.03,
           "precip_deviation": 0,
-          "temp_current": 28.805000000000003,
+          "temp_current": 28.68,
           "temp_avg": 24.57,
-          "humidity": 34.82666666666666
+          "humidity": 33.70375
         }
       },
       "alerts": [],
@@ -830,12 +821,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 8.649259259259262,
+          "precip_current": 8.7744,
           "precip_avg": 7.07,
-          "precip_deviation": 22.3,
-          "temp_current": 26.20962962962963,
+          "precip_deviation": 24.1,
+          "temp_current": 26.184800000000006,
           "temp_avg": 25.46,
-          "humidity": 87.22037037037036
+          "humidity": 87.62559999999999
         },
         "202610": {
           "month": "202610",
@@ -857,12 +848,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 0.18500000000000003,
+          "precip_current": 0.13875,
           "precip_avg": 0.21,
           "precip_deviation": 0,
-          "temp_current": 28.563333333333333,
+          "temp_current": 28.2175,
           "temp_avg": 26.06,
-          "humidity": 64.38833333333334
+          "humidity": 62.64
         }
       },
       "alerts": [],
@@ -877,12 +868,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 15.07962962962963,
+          "precip_current": 15.9372,
           "precip_avg": 7.24,
-          "precip_deviation": 108.3,
-          "temp_current": 26.081111111111113,
+          "precip_deviation": 120.1,
+          "temp_current": 26.032400000000003,
           "temp_avg": 25.26,
-          "humidity": 89.03037037037036
+          "humidity": 89.32839999999999
         },
         "202610": {
           "month": "202610",
@@ -904,12 +895,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 0.006666666666666667,
+          "precip_current": 0.005,
           "precip_avg": 0.07,
           "precip_deviation": 0,
-          "temp_current": 28.33833333333334,
+          "temp_current": 27.996250000000003,
           "temp_avg": 24.13,
-          "humidity": 59.47333333333333
+          "humidity": 56.01
         }
       },
       "alerts": [
@@ -917,9 +908,9 @@
           "type": "excess_rainfall",
           "severity": "alert",
           "month": "202609",
-          "deviation_pct": 108.3,
+          "deviation_pct": 120.1,
           "title": "Excess rainfall: Benue, Nigeria",
-          "detail": "202609: 108% above average (15.1 vs 7.2 mm/day). Flood/disease risk for Cashew."
+          "detail": "202609: 120% above average (15.9 vs 7.2 mm/day). Flood/disease risk for Cashew."
         },
         {
           "type": "severe_drought",
@@ -941,12 +932,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 3.6540740740740745,
+          "precip_current": 3.9452000000000003,
           "precip_avg": 4.5,
-          "precip_deviation": -18.8,
-          "temp_current": 28.87185185185185,
+          "precip_deviation": -12.3,
+          "temp_current": 28.814399999999992,
           "temp_avg": 27.49,
-          "humidity": 72.68666666666667
+          "humidity": 73.0428
         },
         "202610": {
           "month": "202610",
@@ -968,12 +959,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 0.0016666666666666668,
+          "precip_current": 0.00125,
           "precip_avg": 0.02,
           "precip_deviation": 0,
-          "temp_current": 23.675,
+          "temp_current": 24.240000000000002,
           "temp_avg": 20.54,
-          "humidity": 43.38833333333333
+          "humidity": 45.1075
         }
       },
       "alerts": [],
@@ -988,12 +979,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 0.2411111111111111,
+          "precip_current": 0.26039999999999996,
           "precip_avg": 1.03,
-          "precip_deviation": -76.6,
-          "temp_current": 32.97888888888889,
+          "precip_deviation": -74.7,
+          "temp_current": 33.011199999999995,
           "temp_avg": 31.46,
-          "humidity": 42.923703703703715
+          "humidity": 42.528
         },
         "202610": {
           "month": "202610",
@@ -1018,9 +1009,9 @@
           "precip_current": 0.0,
           "precip_avg": 0.13,
           "precip_deviation": 0,
-          "temp_current": 21.37,
+          "temp_current": 21.623749999999998,
           "temp_avg": 17.21,
-          "humidity": 30.194999999999997
+          "humidity": 31.54
         }
       },
       "alerts": [
@@ -1028,9 +1019,9 @@
           "type": "severe_drought",
           "severity": "alert",
           "month": "202609",
-          "deviation_pct": -76.6,
+          "deviation_pct": -74.7,
           "title": "Severe drought: Rajasthan, India",
-          "detail": "202609: -77% below average (0.2 vs 1.0 mm/day). Critical for Cumin/Guar."
+          "detail": "202609: -75% below average (0.3 vs 1.0 mm/day). Critical for Cumin/Guar."
         }
       ],
       "status": "alert"
@@ -1044,12 +1035,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 3.037037037037037,
+          "precip_current": 2.9776,
           "precip_avg": 3.45,
-          "precip_deviation": -12.0,
-          "temp_current": 29.811481481481476,
+          "precip_deviation": -13.7,
+          "temp_current": 29.713599999999996,
           "temp_avg": 28.07,
-          "humidity": 66.59259259259258
+          "humidity": 66.9616
         },
         "202610": {
           "month": "202610",
@@ -1071,12 +1062,12 @@
         },
         "202612": {
           "month": "202612",
-          "precip_current": 2.556666666666666,
+          "precip_current": 1.9174999999999998,
           "precip_avg": 2.15,
-          "precip_deviation": 18.9,
-          "temp_current": 24.855,
+          "precip_deviation": -10.8,
+          "temp_current": 24.73625,
           "temp_avg": 23.62,
-          "humidity": 84.22
+          "humidity": 82.71875
         }
       },
       "alerts": [],
@@ -1091,12 +1082,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 3.355185185185186,
+          "precip_current": 3.4708000000000006,
           "precip_avg": 3.32,
-          "precip_deviation": 1.1,
-          "temp_current": 28.05703703703703,
+          "precip_deviation": 4.5,
+          "temp_current": 28.046399999999995,
           "temp_avg": 27.16,
-          "humidity": 71.30037037037036
+          "humidity": 71.46039999999999
         },
         "202610": {
           "month": "202610",
@@ -1121,9 +1112,9 @@
           "precip_current": 0.0,
           "precip_avg": 0.0,
           "precip_deviation": 0,
-          "temp_current": 26.526666666666667,
+          "temp_current": 26.1425,
           "temp_avg": 21.9,
-          "humidity": 19.26666666666667
+          "humidity": 19.85375
         }
       },
       "alerts": [],
@@ -1138,12 +1129,12 @@
       "months": {
         "202609": {
           "month": "202609",
-          "precip_current": 17.286666666666665,
+          "precip_current": 17.5248,
           "precip_avg": 8.46,
-          "precip_deviation": 104.3,
-          "temp_current": 24.628888888888895,
+          "precip_deviation": 107.1,
+          "temp_current": 24.653600000000004,
           "temp_avg": 23.94,
-          "humidity": 87.45222222222222
+          "humidity": 87.47
         },
         "202610": {
           "month": "202610",
@@ -1168,9 +1159,9 @@
           "precip_current": 0.0,
           "precip_avg": 0.01,
           "precip_deviation": 0,
-          "temp_current": 26.918333333333337,
+          "temp_current": 26.607500000000005,
           "temp_avg": 20.88,
-          "humidity": 20.506666666666664
+          "humidity": 20.76875
         }
       },
       "alerts": [
@@ -1178,9 +1169,9 @@
           "type": "excess_rainfall",
           "severity": "alert",
           "month": "202609",
-          "deviation_pct": 104.3,
+          "deviation_pct": 107.1,
           "title": "Excess rainfall: Kaduna, Nigeria",
-          "detail": "202609: 104% above average (17.3 vs 8.5 mm/day). Flood/disease risk for Ginger."
+          "detail": "202609: 107% above average (17.5 vs 8.5 mm/day). Flood/disease risk for Ginger."
         }
       ],
       "status": "alert"
