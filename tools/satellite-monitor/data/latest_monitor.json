@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T02:03:05.023325",
+  "generated_utc": "2026-12-16T16:52:54.688673",
   "enso": {
     "season": "DJF 2026",
     "oni_value": -0.39,
@@ -10,7 +10,7 @@
       "commodity": "Cocoa",
       "risk_level": "high",
       "risk_label": "HIGH RISK",
-      "detail": "Monitoring: Ashanti, Ghana, Western, Ghana, Cross River, Nigeria, Ondo, Nigeria. Issues: consecutive drought, excess rainfall (4 alerts).",
+      "detail": "Monitoring: Ashanti, Ghana, Western, Ghana, Cross River, Nigeria, Ondo, Nigeria. Issues: excess rainfall, consecutive drought (4 alerts).",
       "alert_count": 4,
       "price_impact": {
         "current_price": 8500,
@@ -61,7 +61,7 @@
       "commodity": "Shea",
       "risk_level": "high",
       "risk_label": "HIGH RISK",
-      "detail": "Monitoring: Northern, Ghana, Upper West, Ghana, Niger State, Nigeria. Issues: severe drought, consecutive drought, excess rainfall (4 alerts).",
+      "detail": "Monitoring: Northern, Ghana, Upper West, Ghana, Niger State, Nigeria. Issues: excess rainfall, severe drought, consecutive drought (4 alerts).",
       "alert_count": 4,
       "price_impact": {
         "current_price": 1200,
